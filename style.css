@@ -1,0 +1,10 @@
+:root{--bg:#070708;--fg:#e9e6e3;--mut:#9a9591;--acc:#ff2d3d}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.65 ui-monospace,"JetBrains Mono",Consolas,monospace}
+main{max-width:760px;margin:0 auto;padding:48px 22px 80px}
+h1{font-size:28px;margin:0 0 6px}h1 i{color:var(--acc);font-style:normal}
+h2{font-size:18px;margin:34px 0 8px;color:var(--acc)}
+p,li{color:var(--fg)}.m{color:var(--mut)}
+a{color:var(--acc)}
+nav{margin:0 0 28px;font-size:14px}nav a{margin-right:18px}
+hr{border:0;border-top:1px solid #2a2626;margin:36px 0}
