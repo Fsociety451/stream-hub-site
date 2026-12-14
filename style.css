@@ -8,3 +8,6 @@ p,li{color:var(--fg)}.m{color:var(--mut)}
 a{color:var(--acc)}
 nav{margin:0 0 28px;font-size:14px}nav a{margin-right:18px}
 hr{border:0;border-top:1px solid #2a2626;margin:36px 0}
+.btns{display:flex;flex-wrap:wrap;gap:10px;margin:14px 0}
+.btn{display:inline-block;padding:9px 16px;border:1px solid var(--acc);color:var(--fg);text-decoration:none}
+.btn:hover{background:var(--acc);color:var(--bg)}
